@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Help Center — Seva Meal</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<script>
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                primary: '#0D2A3C',
+                primaryDark: '#04121D',
+                primaryDeep: '#1D4B68',
+                primaryLight: '#4095C9',
+                primaryLightest: '#C2DEF9',
+                bgColor: '#F5FAFF',
+            },
+            fontFamily: {
+                sans: ['Outfit', 'sans-serif'],
+            },
+        }
+    }
+}
+</script>
+
+<style>
+html { scroll-behavior: smooth; }
+
+.section-content p {
+    font-size: .9375rem;
+    color: #374151;
+    line-height: 1.75;
+    margin-bottom: .75rem;
+}
+
+.section-content ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: .75rem;
+}
+
+.section-content ul li {
+    font-size: .9375rem;
+    color: #374151;
+    line-height: 1.75;
+    padding-left: 1.25rem;
+    position: relative;
+}
+
+.section-content ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: .65rem;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #4095C9;
+}
+</style>
+</head>
+
+<body class="bg-bgColor font-sans min-h-screen">
+
+<nav class="bg-primary sticky top-0 z-50">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-xl bg-primaryDeep flex items-center justify-center text-lg">🍱</div>
+            <div>
+                <div class="text-white font-semibold text-sm">Seva Meal</div>
+                <div class="text-primaryLightest text-xs">Food that carries kindness</div>
+            </div>
+        </div>
+        <div class="text-primaryLightest text-xs">Help Center</div>
+    </div>
+</nav>
+
+<main class="max-w-3xl mx-auto px-4 py-8 pb-20">
+
+<div class="bg-primary rounded-2xl px-6 py-8 mb-8 text-white">
+    <div class="inline-flex items-center gap-2 bg-primaryDeep rounded-full px-3 py-1 text-xs text-primaryLightest mb-4">
+        💬 Help & Support
+    </div>
+
+    <h1 class="text-2xl font-bold mb-2">Help Center</h1>
+
+    <p class="text-primaryLightest text-sm leading-relaxed">
+        Find answers to common questions about food donations, volunteering,
+        account management, safety guidelines and support.
+    </p>
+</div>
+
+<div class="grid grid-cols-2 gap-3 mb-8">
+    <div class="bg-white rounded-xl border border-primaryLightest p-4">
+        <div class="text-2xl mb-2">🍽️</div>
+        <div class="text-sm font-semibold text-primary">Food Donation</div>
+        <div class="text-xs text-gray-500 mt-1">Donate safely and responsibly</div>
+    </div>
+
+    <div class="bg-white rounded-xl border border-primaryLightest p-4">
+        <div class="text-2xl mb-2">🚴</div>
+        <div class="text-sm font-semibold text-primary">Volunteer Help</div>
+        <div class="text-xs text-gray-500 mt-1">Pickup and delivery guidance</div>
+    </div>
+</div>
+
+<div class="space-y-4">
+
+<script>
+function faq(id){
+ const el=document.getElementById(id);
+ const icon=document.getElementById("icon-"+id);
+ const open=!el.classList.contains("hidden");
+ el.classList.toggle("hidden",open);
+ icon.textContent=open?"﹢":"﹣";
+}
+</script>
+
+<!-- FAQS -->
+
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h1')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">1</span>
+<span class="font-semibold text-primary text-sm">What is Seva Meal?</span>
+</div>
+<span id="icon-h1" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h1" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Seva Meal connects food donors, volunteers, and NGOs to help reduce food waste and support people in need.</p>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h2')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">2</span>
+<span class="font-semibold text-primary text-sm">How do I donate food?</span>
+</div>
+<span id="icon-h2" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h2" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Open the app, tap Donate Food, enter food details, add pickup location, and submit your donation.</p>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h3')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">3</span>
+<span class="font-semibold text-primary text-sm">What food can be donated?</span>
+</div>
+<span id="icon-h3" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h3" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Donate fresh meals, packaged food within expiry date, fruits, and vegetables. Do not donate spoiled or unsafe food.</p>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h4')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">4</span>
+<span class="font-semibold text-primary text-sm">How do I become a volunteer?</span>
+</div>
+<span id="icon-h4" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h4" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Create an account, complete your profile, and start accepting pickup requests available in your area.</p>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h5')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">5</span>
+<span class="font-semibold text-primary text-sm">How can I track my donation?</span>
+</div>
+<span id="icon-h5" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h5" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Use the My Donations section to track Pending, Accepted, Collected, and Delivered statuses.</p>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h6')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">6</span>
+<span class="font-semibold text-primary text-sm">Why is location access required?</span>
+</div>
+<span id="icon-h6" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h6" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Location helps match nearby donors and volunteers and improves pickup efficiency.</p>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h7')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">7</span>
+<span class="font-semibold text-primary text-sm">How do I delete my account?</span>
+</div>
+<span id="icon-h7" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h7" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Go to Profile → Settings → Delete Account and follow the instructions.</p>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+<button onclick="faq('h8')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">8</span>
+<span class="font-semibold text-primary text-sm">What should I do if food looks unsafe?</span>
+</div>
+<span id="icon-h8" class="text-primaryLight text-lg">﹢</span>
+</button>
+
+<div id="h8" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+<p>Volunteers should reject food that appears spoiled, contaminated, or improperly stored.</p>
+</div>
+</div>
+
+</div>
+
+<div class="mt-8 bg-primaryDeep rounded-2xl p-6 text-white">
+    <div class="text-sm font-semibold mb-1">Still need help?</div>
+    <div class="text-primaryLightest text-sm mb-3">
+        Contact our support team and we'll get back to you within 24–48 business hours.
+    </div>
+
+    <a href="mailto:support@sevameal.in"
+       class="inline-flex items-center gap-2 bg-primaryLightest text-primary text-sm font-semibold px-4 py-2 rounded-xl">
+       ✉️ support@sevameal.in
+    </a>
+</div>
+
+</main>
+
+<footer class="bg-primary text-center py-6">
+    <div class="text-primaryLightest text-xs">© 2025 Seva Meal · Food that carries kindness</div>
+    <div class="text-primaryDeep text-xs mt-1">Built with Flutter & Firebase · Mumbai, India</div>
+</footer>
+
+</body>
+</html>
